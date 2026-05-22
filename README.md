@@ -1,8 +1,4 @@
 # Bitcoin Price Forecasting - End-to-End ML Pipeline
-## AIML Role Assessment - Option 2 Submission
-
----
-
 ## Project Overview
 
 A production-ready time-series forecasting system that predicts Bitcoin closing prices using:
@@ -56,7 +52,7 @@ python bitcoin_forecasting_main.py
 
 ---
 
-#### 2. **OPTION_2_TECHNICAL_DECISION_LOG.md** (Submission Document)
+#### 2. **TECHNICAL_DECISION_LOG.md** (Submission Document)
 
 This is your formal response to the AIML assessment. It contains:
 
