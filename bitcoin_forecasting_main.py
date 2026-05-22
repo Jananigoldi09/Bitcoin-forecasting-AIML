@@ -3,9 +3,6 @@ Bitcoin Price Forecasting: End-to-End ML Pipeline
 ===================================================
 Forecast Bitcoin closing prices using LSTM neural networks and statistical models.
 
-Project: Time-Series Forecasting for AIML Role Assessment
-Author: [Your Name]
-Date: [Current Date]
 
 Technical Stack:
 - Data: yfinance (Bitcoin OHLCV data)
