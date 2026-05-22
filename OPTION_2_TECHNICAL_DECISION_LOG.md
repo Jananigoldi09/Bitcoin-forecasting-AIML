@@ -1,15 +1,3 @@
-================================================================================
-OPTION 2: TECHNICAL DECISION LOG
-Bitcoin Price Forecasting - Time-Series ML Project
-================================================================================
-Candidate: [Your Name]
-Date: [Submission Date]
-Project Duration: ~2-3 hours
-GitHub Link: [Add your GitHub link here]
-
-================================================================================
-EXECUTIVE SUMMARY
-================================================================================
 
 Project: End-to-end machine learning pipeline for Bitcoin price forecasting
 using LSTM neural networks, statistical models, and advanced feature engineering.
