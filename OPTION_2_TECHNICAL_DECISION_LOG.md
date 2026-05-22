@@ -447,7 +447,6 @@ This project demonstrates:
    - Chose elegant solutions (walk-forward, feature engineering)
    - Measured impact (RMSE improvements, consistency checks)
 
-This is the type of thinking valuable in AIML roles: systematic, thoughtful,
-grounded in fundamentals, and production-oriented.
+
 
 ================================================================================
